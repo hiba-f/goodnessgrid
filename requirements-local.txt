@@ -1,0 +1,7 @@
+Flask==2.3.3
+Werkzeug==2.3.7
+Flask-Mail==0.9.1
+mysql-connector-python==9.4.0
+python-dotenv==1.0.0
+itsdangerous==2.2.0
+gunicorn==21.2.0
